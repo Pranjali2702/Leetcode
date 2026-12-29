@@ -64,6 +64,7 @@ A curated collection of my LeetCode solutions in C++, organized by topic with cl
 | ------- | ------- |
 | [0242-valid-anagram](https://github.com/Pranjali2702/Leetcode/tree/master/0242-valid-anagram) |
 | [0455-assign-cookies](https://github.com/Pranjali2702/Leetcode/tree/master/0455-assign-cookies) |
+| [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Pranjali2702/Leetcode/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
 ## Binary Lifting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -84,6 +85,7 @@ A curated collection of my LeetCode solutions in C++, organized by topic with cl
 | [0455-assign-cookies](https://github.com/Pranjali2702/Leetcode/tree/master/0455-assign-cookies) |
 | [0704-binary-search](https://github.com/Pranjali2702/Leetcode/tree/master/0704-binary-search) |
 | [0860-lemonade-change](https://github.com/Pranjali2702/Leetcode/tree/master/0860-lemonade-change) |
+| [1502-can-make-arithmetic-progression-from-sequence](https://github.com/Pranjali2702/Leetcode/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
