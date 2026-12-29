@@ -109,6 +109,7 @@ A curated collection of my LeetCode solutions in C++, organized by topic with cl
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/Pranjali2702/Leetcode/tree/master/0007-reverse-integer) |
 | [0048-rotate-image](https://github.com/Pranjali2702/Leetcode/tree/master/0048-rotate-image) |
+| [2485-find-the-pivot-integer](https://github.com/Pranjali2702/Leetcode/tree/main/2485-find-the-pivot-integer/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -155,4 +156,8 @@ A curated collection of my LeetCode solutions in C++, organized by topic with cl
 | ------- | ------- |
 | [0101-symmetric-tree](https://github.com/Pranjali2702/Leetcode/tree/main/0101-symmetric-tree/) | Easy |
 | [0662-maximum-width-of-binary-tree](https://github.com/Pranjali2702/Leetcode/tree/master/0662-maximum-width-of-binary-tree) |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2485-find-the-pivot-integer](https://github.com/Pranjali2702/Leetcode/tree/main/2485-find-the-pivot-integer/) | Easy |
 <!---LeetCode Topics End-->
