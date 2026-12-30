@@ -110,6 +110,7 @@ A curated collection of my LeetCode solutions in C++, organized by topic with cl
 | [0007-reverse-integer](https://github.com/Pranjali2702/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Pranjali2702/Leetcode/tree/main/0009-palindrome-number/) | Easy |
 | [0048-rotate-image](https://github.com/Pranjali2702/Leetcode/tree/master/0048-rotate-image) |
+| [0263-ugly-number](https://github.com/Pranjali2702/Leetcode/tree/main/0263-ugly-number/) | Easy |
 | [2485-find-the-pivot-integer](https://github.com/Pranjali2702/Leetcode/tree/main/2485-find-the-pivot-integer/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
