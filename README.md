@@ -162,4 +162,8 @@ A curated collection of my LeetCode solutions in C++, organized by topic with cl
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2485-find-the-pivot-integer](https://github.com/Pranjali2702/Leetcode/tree/main/2485-find-the-pivot-integer/) | Easy |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/Pranjali2702/Leetcode/tree/main/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
