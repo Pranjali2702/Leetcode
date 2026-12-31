@@ -59,6 +59,7 @@ A curated collection of my LeetCode solutions in C++, organized by topic with cl
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Pranjali2702/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0141-linked-list-cycle](https://github.com/Pranjali2702/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0242-valid-anagram](https://github.com/Pranjali2702/Leetcode/tree/master/0242-valid-anagram) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/Pranjali2702/Leetcode/tree/main/1015-smallest-integer-divisible-by-k/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -111,6 +112,7 @@ A curated collection of my LeetCode solutions in C++, organized by topic with cl
 | [0009-palindrome-number](https://github.com/Pranjali2702/Leetcode/tree/main/0009-palindrome-number/) | Easy |
 | [0048-rotate-image](https://github.com/Pranjali2702/Leetcode/tree/master/0048-rotate-image) |
 | [0263-ugly-number](https://github.com/Pranjali2702/Leetcode/tree/main/0263-ugly-number/) | Easy |
+| [1015-smallest-integer-divisible-by-k](https://github.com/Pranjali2702/Leetcode/tree/main/1015-smallest-integer-divisible-by-k/) | Medium |
 | [2485-find-the-pivot-integer](https://github.com/Pranjali2702/Leetcode/tree/main/2485-find-the-pivot-integer/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
@@ -166,4 +168,8 @@ A curated collection of my LeetCode solutions in C++, organized by topic with cl
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Pranjali2702/Leetcode/tree/main/1791-find-center-of-star-graph/) | Easy |
+## Pigeonhole Principle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/Pranjali2702/Leetcode/tree/main/1015-smallest-integer-divisible-by-k/) | Medium |
 <!---LeetCode Topics End-->
